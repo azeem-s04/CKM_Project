@@ -1,10 +1,3 @@
-# -*- coding: utf-8 -*-
-"""
-Created on Fri Nov 13 18:27:55 2026
-
-@author: azeem
-"""
-
 #%% Preamble
 
 from pathlib import Path
