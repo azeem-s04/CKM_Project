@@ -3,19 +3,21 @@ CKM_Project/
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
-├── project_structure.txt <---- CURRENT
+├── project_structure.txt
 │
 ├── data/
 │
 ├── figures/
+     └── unitarity_triangles.svg
+     └── column_bd_triangle.svg
 │
 ├── modules/
-│   ├── ckm.py
-│   ├── unitarity.py
+     └── ckm.py
+     └── unitarity.py
 │
 ├── notebooks/
-│   ├── 01_CKM_Construction.py
-│   ├── 02_Unitarity.py
+     └── 01_CKM_Construction.py
+     └── 02_Unitarity.py
 │
 ├── report/
 │
