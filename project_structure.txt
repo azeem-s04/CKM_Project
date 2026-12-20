@@ -8,8 +8,14 @@ CKM_Project/
 ├── data/
 │
 ├── figures/
+     └── varying_ckm_parameters/
+ 	  └── varying_theta12.svg
+ 	  └── varying_theta13.svg
+ 	  └── varying_theta23.svg
+ 	  └── varying_delta.svg
      └── unitarity_triangles.svg
      └── column_bd_triangle.svg
+     └── CKM_unitarity_triangle.svg
 │
 ├── modules/
      └── ckm.py
@@ -18,6 +24,7 @@ CKM_Project/
 ├── notebooks/
      └── 01_CKM_Construction.py
      └── 02_Unitarity.py
+     └── 03_Triangle.py
 │
 ├── report/
 │

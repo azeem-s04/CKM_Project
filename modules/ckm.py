@@ -1,9 +1,3 @@
-# -*- coding: utf-8 -*-
-"""
-Created on Thu Nov 12 14:34:15 2026
-
-@author: azeem
-"""
 import numpy as np
 
 def CKM_matrix(theta_12, theta_13, theta_23, delta):

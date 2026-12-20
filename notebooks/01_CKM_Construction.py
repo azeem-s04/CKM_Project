@@ -28,7 +28,7 @@ print(V)
 
 #%% Unitarity check
 
-deviation_U = unitarity.unitarity(V)
+deviation_U = unitarity.check_unitarity(V)
 
 print(np.abs(deviation_U), 
       "\n ------------------------------------------------------------ \n" +

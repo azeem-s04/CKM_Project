@@ -34,7 +34,7 @@ print("\nMaximum residual:", np.max(np.abs(U)))
 
 #%% Complex plane representation
 unitarity.unitarity_relations(V, triangle="column_db", residuals=False, 
-                              text=True)
+                              text=True, plot=True, save=True)
 
 #%% All triangles on same plot
-unitarity.plot_unitarity_triangles(V)
+unitarity.plot_unitarity_triangles(V, save=True)
